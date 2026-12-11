@@ -1,0 +1,16 @@
+{
+  "name": "minemass-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord pentru MineMass: tickete, ban, timeout, mute, mesaj de bun venit",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.0",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
